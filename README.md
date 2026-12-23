@@ -61,7 +61,7 @@ See the [full analysis report](reports/customer_churn_analysis_report.md) for th
 Customer_Churn_Analysis_Internship/
 ├── data/
 │   ├── raw/
-│   │   └── Telco_Customer_Churn_Dataset.csv  # Input dataset (kept out of Git)
+│   │   └── Telco_Customer_Churn_Dataset.csv 
 │   └── processed/
 │       └── telco_customer_churn_clean.csv    # Generated cleaned dataset
 ├── notebooks/
